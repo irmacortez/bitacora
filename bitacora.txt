@@ -1,0 +1,78 @@
+CORTEZ IRMA NOEMI12:56
+Buenas tardes, Profesor:
+con respecto al ejercicio del carrito de compras que me pasó ,
+lo hice con una arquitectura de capas: Interfaces, Lógica de Negocios,
+Datos y simulación de operaciones.
+Todo bien, lo mismo hice con los otros ejercicios: el de Facturación, Biblioteca y Hotel.
+Lo único  que tengo un problema importante: cuando realizo la configuración, con la carpeta dist, dentro de ella deberían ir los compilados del proyecto.Pero cuando compila esos archivos son enviados a la carpeta src.Le envío el código de tsconfig.json y package.jason, para ver que tengo que corregir, consulté a IA, y me dice que está bien, pero hace 2 semanas que no logro compilar.
+Package.json:
+
+{
+  "name": "examen-carrito2",
+  "version": "1.0.0",
+  "description": "Administracion carrito",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start":"node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/irmacortez/examen-carrito2.git&quot;
+  },
+  "keywords": ["carrito","gestion","productos"],
+  "author": "Irma",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/irmacortez/examen-carrito2/issues&quot;
+  },
+  "homepage": "https://github.com/irmacortez/examen-carrito2#readme&quot;
+}
+
+-----------------------------------------------------------------------------------
+tsconfig.json
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+     "rootDir": "./src",
+     "outDir": "./dist",
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "commonjs",
+    "target": "es6",
+    "types": [],
+    // For nodejs:
+    // "lib": ["esnext"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    //"noUncheckedIndexedAccess": true,
+    //"exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    //"jsx": "react-jsx",
+    //"verbatimModuleSyntax": true,
+    //"isolatedModules": true,
+    //"noUncheckedSideEffectImports": true,
+    //"moduleDetection": "force",
+    //"skipLibCheck": true,
+  }
+}
